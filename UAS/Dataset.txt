@@ -1,0 +1,3 @@
+dataset diambil dari HandGesture2Robot
+Kelas 'point'     -> telunjuk lurus, jari lain menekuk  -> 4 arah
+Kelas 'release'   -> 5 jari terbuka menghadap kamera    -> PALM (berhenti)
